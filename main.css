@@ -1,0 +1,104 @@
+body{
+	font-family: "Franklin Bold" Arial, sans-serif;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	margin-right: 0px;
+	
+}
+
+
+.site-banner{
+	background-color:#003366 ;
+	text-align: center;
+	padding-bottom: 0px;
+	padding-top: 0px;
+}
+
+.logo{
+	 max-width: 400px;
+
+	 
+}
+
+.story-header{
+	font: "Franklin Bold";
+}
+
+
+.article{
+	max-width: 1400px;
+	margin: 0px auto;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.deck{
+	font-size: 20px;
+	font-weight: normal;
+}
+
+.byline{
+	font-size: 16px;
+	margin-bottom: 2px;
+}
+
+.publish-date{
+	font-size: 14px;
+	color: #666666;
+}
+
+
+img{
+	width:100%;
+}
+
+.photo-caption{
+	color:#666666;
+	margin-top: 0px;
+	font-size: 18px;
+	font-family: "Franklin Light";
+}
+
+.story-body{
+	max-width:800px;
+	font-size: 17px;
+	padding-bottom: 100px;
+}
+
+.NYS{
+	width: 100%;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.wrapper{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.hello{
+    display: grid;
+    grid-template-columns:1fr 12fr;
+    gap: 15px;
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+    .hello{
+        grid-template-columns: 1fr;
+    }
+
+    h3{
+    	font-family: Franklin Bold;
+    }
+
